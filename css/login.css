@@ -93,6 +93,13 @@ html{scroll-behavior: smooth;}
   -webkit-text-fill-color: transparent;
   animation: gradientMove 5s ease infinite;
 }
+@media (max-width:767px) {
+    .login h3
+    {
+        font-size:30px
+    }
+    
+}
 
 .login h2 
 {
@@ -168,4 +175,5 @@ html{scroll-behavior: smooth;}
   0% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
   100% { background-position: 0% 50%; }
+
   }
